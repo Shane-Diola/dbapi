@@ -6,26 +6,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dragon Ball Characters</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
   <style>
     body {
-      background-color: #000;
-      background-image:
-        radial-gradient(circle, rgba(255, 255, 255, 0.15) 1px, transparent 1px),
-        radial-gradient(circle, rgba(255, 255, 255, 0.1) 2px, transparent 2px),
-        radial-gradient(circle, rgba(255, 255, 255, 0.05) 3px, transparent 3px);
-      background-size: 40px 40px, 80px 80px, 120px 120px;
-      background-position: 0 0, 20px 40px, 60px 80px;
-      background-repeat: repeat;
+      background: url('b.jpg') no-repeat center center fixed;
+      background-size: cover;
       padding-top: 85px;
       margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     }
+
 
     nav.navbar {
       background: rgba(51, 47, 47, 0.4);
       backdrop-filter: blur(10px);
       font-weight: 500;
       font-family: 'Bebas Neue', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-
     }
 
     .navbar-brand {
@@ -53,15 +49,17 @@
       width: 100%;
       height: 350px;
       object-fit: contain;
-      background-color: #5388ba;
+      background-color: #7dc6eb;
     }
+
 
     #cardContainer .card {
       border: none;
       border-radius: 15px;
-      background: rgba(255, 255, 255, 0.8);
+      background: #7dc6eb;
       box-shadow: 0 0 15px rgba(58, 12, 12, 0.1);
       transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
     }
 
     #cardContainer .card:hover {
@@ -84,7 +82,7 @@
 
     .video-container {
       width: 100%;
-      height: 500px;
+      height: 478px;
       overflow: hidden;
       margin-top: -18px;
       position: relative;
@@ -144,11 +142,27 @@
       transition: color 0.3s;
     }
 
+    .modal-card-size {
+      width: 302px;
+      max-width: 302px;
+      box-shadow: 0 0 25px rgba(255, 200, 0, 0.7), 0 0 25px rgba(0, 150, 255, 0.5);
+      border-radius: 15px;
+      margin: auto;
+
+    }
+
+    .modal-dialog {
+      display: flex;
+      align-items: center;
+      min-height: 100vh;
+    }
+
     footer {
       background: #000000;
       padding: 1rem 0;
       text-align: center;
-      color: #ffffff;
+      color: #eec24a !important;
+      transition: color 0.3s;
       font-size: 0.9rem;
       width: 100%;
     }
@@ -187,7 +201,7 @@
     <h1 class="display-4 fw-bold text-warning" style="text-shadow: 2px 2px #000;">
       Dragon Ball Universe: Heroes & Villains
     </h1>
-    <p class="lead text-white-50">
+    <p class="lead text-white">
       Meet the Saiyans, Earthlings, and Foes Who Make Every Battle Legendary!
     </p>
 
@@ -218,16 +232,11 @@
               <div class="col-md-6 text-end">
                 <p class="lead overview-text text-white mb-0">
                   <b>Dragon Ball</b> is a legendary anime and manga franchise that has been powering up imaginations
-                  since the
-                  1980s, thanks to Akira Toriyama’s brilliant mix of epic battles, humor, and adventure. From Goku’s
-                  humble
-                  beginnings to universe-shaking showdowns in Dragon Ball Super, the series has grown into a global
-                  phenomenon
-                  filled with unforgettable characters, iconic transformations, and timeless themes. Whether you’re a
-                  longtime
-                  fan or just starting your journey, Dragon Ball offers an action-packed universe that’s always ready to
-                  go
-                  beyond its limits.
+                  since the 1980s, thanks to Akira Toriyama’s brilliant mix of epic battles, humor, and adventure. From
+                  Goku’s
+                  humble beginnings to universe-shaking showdowns in Dragon Ball Super, the series has grown into a
+                  global
+                  phenomenon filled with unforgettable characters, iconic transformations, and timeless themes.
                 </p>
               </div>
             </div>
@@ -239,42 +248,71 @@
 
   <div id="trivia" class="container mt-5 pt-5">
     <h2 class="display-5 fw-bold text-info text-center mb-4" style="text-shadow: 2px 2px #222;">
-      Unleash the Lore: Dragon Ball Fun Facts
+      Dragon Ball Lore & Fun
     </h2>
     <div class="row g-4">
-  <div class="col-md-4">
-    <div class="card bg-dark text-white h-100 shadow-lg border-0">
-      <div class="card-body text-center">
-        <h5 class="card-title text-warning">GOKU'S ORIGINAL NAME</h5>
-        <p class="card-text lead">Goku’s original Saiyan name is Kakarot, a reference to “carrot”.</p>
+      <div class="col-md-4">
+        <div class="card bg-dark text-white h-100 shadow-lg border-0">
+          <div class="card-body text-center">
+            <h5 class="card-title text-warning">Goku's Saiyan Name</h5>
+            <p class="card-text lead" style="text-align: justify;">
+              Goku was born as Kakarot on Planet Vegeta. The name “Kakarot” is a pun on
+              “carrot,” continuing Akira Toriyama’s tradition of naming Saiyans after vegetables.</p>
+
+          </div>
+        </div>
       </div>
-    </div>
-  </div>
-  <div class="col-md-4">
-    <div class="card bg-dark text-white h-100 shadow-lg border-0">
-      <div class="card-body text-center">
-        <h5 class="card-title text-warning">DRAGON BALLS</h5>
-        <p class="card-text lead">There are seven Dragon Balls, each with a unique number of stars from 1 to 7.</p>
+      <div class="col-md-4">
+        <div class="card bg-dark text-white h-100 shadow-lg border-0">
+          <div class="card-body text-center">
+            <h5 class="card-title text-warning">Dragon Balls</h5>
+            <p class="card-text lead" style="text-align: justify;">
+              The seven Dragon Balls summon the Eternal Dragon, each marked with 1 to 7 starsand granting wishes when
+              gathered.</p>
+          </div>
+        </div>
       </div>
-    </div>
-  </div>
-  <div class="col-md-4">
-    <div class="card bg-dark text-white h-100 shadow-lg border-0">
-      <div class="card-body text-center">
-        <h5 class="card-title text-warning">POWER LEVELS</h5>
-        <p class="card-text lead">Power levels are often “over 9000!” but the scale evolves as the series progresses.</p>
+      <div class="col-md-4">
+        <div class="card bg-dark text-white h-100 shadow-lg border-0">
+          <div class="card-body text-center">
+            <h5 class="card-title text-warning ">Power Levels</h5>
+            <p class="card-text lead" style="text-align: justify;">
+              Power levels measure a fighter’s strength and have evolved throughout the series,
+              often exceeding the iconic “over 9000!” benchmark.</p>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-4 pt-0 pb-5">
+        <a href="https://animixly.com/articles/comprehensive-dragon-ball-franchise-overview/" target="_blank"
+          class="see-more-link">
+          See More Details
+        </a>
       </div>
     </div>
   </div>
 
-  <div class="text-center mt-4 pt-0 pb-5">
-    <a href="https://animixly.com/articles/comprehensive-dragon-ball-franchise-overview/" target="_blank"
-      class="see-more-link">
-      See More Details
-    </a>
+  <div class="modal fade" id="characterModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-white modal-card-size">
+        <div class="modal-body p-0">
+          <div class="imgContainer">
+            <img id="modalImage" class="w-100 rounded-top"
+              style="height:350px; object-fit:contain; background:#7dc6eb;">
+          </div>
+          <div class="p-3 text-center">
+            <h5 id="modalName" class="fw-bold mb-2"></h5>
+            <p class="mb-1"><strong>Gender:</strong> <span id="modalGender"></span></p>
+            <p class="mb-1"><strong>Race:</strong> <span id="modalRace"></span></p>
+            <p class="mb-1"><strong>Affiliation:</strong> <span id="modalAffiliation"></span></p>
+            <p class="mb-2"><strong>Ki:</strong> <span id="modalKi"></span></p>
+            <button class="btn btn-outline-light btn-sm mt-2" data-bs-dismiss="modal">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
-</div>
-
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
@@ -285,61 +323,73 @@
     const nextBtn = document.getElementById("nextBtn");
 
     function scrollToCards() {
-      const section = document.getElementById("characters");
-      section.scrollIntoView({ behavior: "smooth" });
+      document.getElementById("characters").scrollIntoView({ behavior: "smooth" });
     }
-
 
     let page = 1;
     const perPage = 7;
     const totalCharacters = 35;
 
-    const loadDragonBall = async () => {
+    function openModal(character) {
+      document.getElementById("modalName").textContent = character.name || "Unknown";
+      document.getElementById("modalImage").src = character.image || "";
+      document.getElementById("modalGender").textContent = character.gender || "Unknown";
+      document.getElementById("modalRace").textContent = character.race || "Unknown";
+      document.getElementById("modalAffiliation").textContent = character.affiliation || "Unknown";
+      document.getElementById("modalKi").textContent = character.ki || "N/A";
+      new bootstrap.Modal(document.getElementById("characterModal")).show();
+    }
+
+    async function loadDragonBall() {
       cardContainer.innerHTML = "";
       loadingBar.style.width = "0%";
-
       const start = (page - 1) * perPage + 1;
       const end = Math.min(start + perPage - 1, totalCharacters);
 
       for (let i = start; i <= end; i++) {
         try {
           const response = await fetch('https://dragonball-api.com/api/characters/' + i);
-          const got = await response.json();
-
-          const imgSrc = got?.image || 'https://via.placeholder.com/300x350?text=No+Image';
-          const charName = got?.name || 'Unknown';
+          const c = await response.json();
+          const imgSrc = c?.image || 'https://via.placeholder.com/300x350?text=No+Image';
+          const charName = c?.name || 'Unknown';
 
           cardContainer.innerHTML += `
             <div class="col-10 col-sm-12 col-md-6 col-lg-4 d-flex justify-content-center align-items-stretch">
-              <div class="card rounded-3 my-3" style="width: 302px;">
+              <div class="card rounded-3 my-3" style="width:302px;" onclick='openModal(${JSON.stringify(c)})'>
                 <div class="imgContainer">
                   <img src="${imgSrc}" class="rounded-top" alt="${charName}">
                 </div>
                 <div class="characterName">${charName}</div>
               </div>
             </div>`;
-
           loadingBar.style.width = (((i - start + 1) / (end - start + 1)) * 100) + '%';
         } catch (err) {
           console.error("Failed to fetch character", i, err);
         }
       }
-    };
+    }
 
-    nextBtn.addEventListener("click", () => {
-      if (page * perPage < totalCharacters) page++;
-      loadDragonBall().then(scrollToCards);
-    });
-
-    prevBtn.addEventListener("click", () => {
-      if (page > 1) page--;
-      loadDragonBall().then(scrollToCards);
-    });
+    nextBtn.addEventListener("click", () => { if (page * perPage < totalCharacters) page++; loadDragonBall().then(scrollToCards); });
+    prevBtn.addEventListener("click", () => { if (page > 1) page--; loadDragonBall().then(scrollToCards); });
 
     loadDragonBall();
   </script>
 
-  <footer> © 2025 Shane B. Diola | All Rights Reserved </footer>
+  <footer class="text-center py-4">
+    <div class="mb-2">
+      <a href="https://facebook.com" target="_blank" class="text-white mx-2 fs-4 text-decoration-none">
+        <i class="bi bi-facebook"></i>
+      </a>
+      <a href="https://instagram.com" target="_blank" class="text-white mx-2 fs-4 text-decoration-none">
+        <i class="bi bi-instagram"></i>
+      </a>
+      <a href="https://github.com/Shane-Diola" target="_blank" class="text-white mx-2 fs-4 text-decoration-none">
+        <i class="bi bi-github"></i>
+      </a>
+    </div>
+    <div>© 2025 Shane B. Diola | All Rights Reserved</div>
+  </footer>
+
 </body>
 
 </html>
